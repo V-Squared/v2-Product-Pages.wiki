@@ -1,9 +1,5 @@
 * [[Home]]
-* ViPC Advantage
-   * [[Community Advantage]]
-   * [[Modular PC Advantage]]
-   * [[Portable PC Advantage]]
-   * [[Custom PC Advantage]]
+* [[ViPC Advantage]]
 * ViCase — Mini PC Case
    * [[ViCase Features]]
    * [[ViCase Models]]
