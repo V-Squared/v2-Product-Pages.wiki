@@ -21,3 +21,7 @@
 ## FTDI Serial TTL-232 USB Cable
 - [Adafruit►FTDI Serial TTL-232 USB Cable](https://www.adafruit.com/products/70)
 
+
+# ViCase RGB Lights <a name="vicase-rgb-lights">
+- 3 Strips of RGB Lighs
+
