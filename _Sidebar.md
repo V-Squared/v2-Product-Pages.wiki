@@ -14,3 +14,7 @@
 * ViPanel — Cool PC Control
    * [[ViPanel Features]]
    * [[ViPanel Accessories]]
+* ViDock — PCI Express Expansion
+   * [[ViDock Features]]
+   * [[ViDock Models]]
+   * [[ViDock Accessories]]
