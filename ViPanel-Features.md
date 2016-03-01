@@ -76,7 +76,6 @@ Connectors listed left to right:
 - 1 x **CPU Thermal Sensor:** 2 Pin, keyed
 - 2 x **USB-to-Mobo:** 2x5 Pin-Header, keyed
 - 1 x **ATX 4 Pin:** 4 Pin, Molex, special key
-- 
 
 # Mounting Options
 ##  In ViCase
