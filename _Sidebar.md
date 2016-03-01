@@ -11,3 +11,5 @@
    * [[ViBare Features]]
    * [[ViBare Models]]
    * [[ViBare Accessories]]
+* ViPanel — Cool PC Control
+   * [[ViPanel Features]]
