@@ -1,3 +1,5 @@
+![](http://v-squared.github.io/v2-Configurator/images/expansion/config/ViCase/ViCase-Size/Gallery/ViCase-Overview-1.jpg)
+
 |                  &nbsp; |         ViCase-Tiny        |          ViCase-Mini         |          ViCase-Small         |
 |------------------------:|:--------------------------:|:----------------------------:|:-----------------------------:|
 |               Size [mm] |         210x210x83         |          245x245x108         |          330x245x108          |
