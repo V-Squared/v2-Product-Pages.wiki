@@ -1,4 +1,4 @@
-# Home►ViPC Product Pages
+# Wiki Home►ViPC Product Pages
 
 ## About ViPC Product Pages <a name="about-product-pages">
 ### What are ViPC Product Pages
