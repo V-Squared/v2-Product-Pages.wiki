@@ -1,5 +1,10 @@
 - ViCase Feet
 - ViCase VESA
 - ViCase Access
-- Arduino
-- RGB Lights
+- Arduino Mini Pro
+- ViCase RGB Lights
+- ViCase Cooler M
+- ViCase Cooler L
+- ViCase Cooler XL
+- ViCase Remote
+- ViCase Parallel
