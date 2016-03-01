@@ -1,3 +1,4 @@
+* [[Home]]
 * ViCase — Mini PC Case
    * [[ViCase Features]]
    * [[ViCase Models]]
