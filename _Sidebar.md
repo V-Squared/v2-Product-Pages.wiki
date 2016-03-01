@@ -13,3 +13,4 @@
    * [[ViBare Accessories]]
 * ViPanel — Cool PC Control
    * [[ViPanel Features]]
+   * [[ViPanel Accessories]]
