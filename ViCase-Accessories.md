@@ -18,3 +18,6 @@
 ## Arduino Pro Mini
 - [Adafruit►Arduino Pro Mini](https://www.adafruit.com/products/2377)
 
+## FTDI Serial TTL-232 USB Cable
+- [Adafruit►FTDI Serial TTL-232 USB Cable](https://www.adafruit.com/products/70)
+
