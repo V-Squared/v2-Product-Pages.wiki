@@ -8,6 +8,6 @@
 |  CPU Cooler Height [mm] |            37 mm           |             59 mm            |             59 mm             |
 |               PCIe Slot |              —             |Low Profile<br>Double Bracket |Full Profile<br>Double Bracket |
 |                PCIe TDP |              —             |              75W             |              150W             |
-|            Power Supply |90W, external<br>AC Adapter + picoATX|200...300W, internal<br>FlexATX|200...400W, internal<br>FlexATX|
+|            Power Supply |90W<br>AC Adapter + picoATX |200...300W<br>internal FlexATX|200...400W<br>internal FlexATX |
 |        Surge Protection |             No             |              Yes             |              Yes              |
 |      Power Distribution |             No             |              Yes             |              Yes              |
