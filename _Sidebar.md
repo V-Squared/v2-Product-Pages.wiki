@@ -1,5 +1,8 @@
 * [[Home]]
 * [[Open Modular V²PC|Open Modular v2-PC]]
+   * [[Story & Benefits|v2-PC-Story]]
+   * [[Standards|v2-PC-Standards]]
+   * [[Accessories|v2-PC-Accessories]]
 * ViCase — Mini PC Case
    * [[ViCase Features]]
    * [[ViCase Models]]
@@ -16,10 +19,8 @@
    * [[ViPanel Features]]
    * [[ViPanel Models]]
    * [[ViPanel Use]]
-* [[V²PC Accessories|v2-PC-Accessories]]
 * ViDock — PCIe Expansion
    * [[ViDock Features]]
    * [[ViDock Models]]
    * [[ViDock Accessories]]
    * [[ViDock Use]]
-* [[V²PC Standards|v2-PC-Standards]]
