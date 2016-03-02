@@ -11,7 +11,9 @@
    * [[ViBare Models]]
 * ViPanel — Cool PC Control
    * [[ViPanel Features]]
+* [[V²PC Accessories|v2-PC-Accessories]]
 * ViDock — PCIe Expansion
    * [[ViDock Features]]
    * [[ViDock Models]]
    * [[ViDock Accessories]]
+* [[V²PC Standards|v2-PC-Standards]]
