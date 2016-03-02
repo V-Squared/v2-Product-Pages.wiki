@@ -1,25 +1,25 @@
 * [[Home]]
-* Open Modular V²PC
-   * [[Story & Benefits|v2-PC-Story]]
-   * [[Standards|v2-PC-Standards]]
-   * [[Accessories|v2-PC-Accessories]]
-* ViCase — Mini PC Case
+* V²: Open Modular PC
+   * [[V² Story & Benefits|v2-PC-Story]]
+   * [[V² Standards|v2-PC-Standards]]
+   * [[V² Accessories|v2-PC-Accessories]]
+* V²Case — Mini PC Case
    * [[ViCase Features]]
    * [[ViCase Models]]
    * [[ViCase Use]]
-* ViPC — Modular Mini PC
+* V²PC — Modular Mini PC
    * [[ViPC Features]]
    * [[ViPC Models]]
    * [[ViPC Use]]
-* ViBare — Mini Bare Bone
+* V²Bare — Mini Bare Bone
    * [[ViBare Features]]
    * [[ViBare Models]]
    * [[ViBare Use]]
-* ViPanel — Cool PC Control
+* V²Panel — Cool PC Control
    * [[ViPanel Features]]
    * [[ViPanel Models]]
    * [[ViPanel Use]]
-* ViDock — PCIe Expansion
+* V²Dock — PCIe Expansion
    * [[ViDock Features]]
    * [[ViDock Models]]
    * [[ViDock Accessories]]
