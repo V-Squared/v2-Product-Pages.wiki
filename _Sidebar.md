@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Open Modular PC]]
+* [[Open Modular V²PC|Open Modular v2-PC]]
 * ViCase — Mini PC Case
    * [[ViCase Features]]
    * [[ViCase Models]]
