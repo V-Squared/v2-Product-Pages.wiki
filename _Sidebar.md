@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Open Modular V²PC|Open Modular v2-PC]]
+* Open Modular V²PC
    * [[Story & Benefits|v2-PC-Story]]
    * [[Standards|v2-PC-Standards]]
    * [[Accessories|v2-PC-Accessories]]
