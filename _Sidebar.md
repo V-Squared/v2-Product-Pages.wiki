@@ -1,5 +1,5 @@
 * [[Home]]
-* [[ViPC Advantage]]
+* [[Open Modular PC]]
 * ViCase — Mini PC Case
    * [[ViCase Features]]
    * [[ViCase Models]]
