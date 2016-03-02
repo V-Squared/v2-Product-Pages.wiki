@@ -13,6 +13,7 @@
 |           Power Supply |90W<br>AC Adapter + picoATX |200...300W<br>internal FlexATX|200...400W<br>internal FlexATX|
 |        Surge Protection |             No             |              Yes             |              Yes            |
 |      Power Distribution |             No             |              Yes             |              Yes            |
+| ViDock Graphics Booster |         optional           |         optional             |          optional           |
 
 
 # IO Comparison
