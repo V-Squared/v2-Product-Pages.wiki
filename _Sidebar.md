@@ -6,6 +6,7 @@
 * ViPC — Modular Mini PC
    * [[ViPC Features]]
    * [[ViPC Models]]
+   * [[ViPC Use]]
 * ViBare — Mini Bare Bone
    * [[ViBare Features]]
    * [[ViBare Models]]
