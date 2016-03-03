@@ -4,9 +4,9 @@
 - it will stay that way
 - we currently use the GPLv3 License:
    - If you want to see another license, open an issue
-   - It means you are free to use any materials for Open Source or Commercial Projects
+   - It means you are free to use any materials for Personal, Community or Commercial Projects
    - It also means you need to publish improvements you made in Open Source
-   - And it would be nice if you would do so in form of a Pull Request
+   - And it would be nice if you would do so in form of a GitHub Pull Request
 
 ## Dual Commercial License later ...
 Some commercial projects would not allow to use the GPLv3 License. We plan to provide an additional Commercial License once there is demand for it. Please open an Issue if you need one.
