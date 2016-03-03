@@ -24,7 +24,7 @@
    * [[ViPanel Features]]
    * [[ViPanel Models]]
    * [[ViPanel Use]]
-* V²Dock — PCIe Expansion
+* V²Dock — V²PC Booster
    * [[ViDock Features]]
    * [[ViDock Models]]
    * [[ViDock Accessories]]
