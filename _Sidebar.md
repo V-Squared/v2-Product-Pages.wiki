@@ -5,7 +5,7 @@
    * [[V² Story & Benefits|v2-PC-Story]]
    * [[V² Standards|v2-PC-Standards]]
    * [[V² Accessories|v2-PC-Accessories]]
-   * [[V² License|v2-License]]
+   * [[V² License & Brands|v2-License-and-Brands]]
 * V²Case — Mini PC Case
    * [[ViCase Features]]
    * [[ViCase Models]]
