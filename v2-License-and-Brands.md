@@ -47,3 +47,4 @@ Open a GitHub Issue in the corresponding repository if you have questions on imp
 ## Village Tronic, Phoenix Logo, ViXYZ
 - These brands are owned by Village Tronic and are used to represent Products and Services rendered
 - Simply put: Use your Company Name and Product Name for your products
+- Village Tronic obtained the V²License under conditions above and build V² Compatible products with it, that it promoted under its company brand and its product names. We use a simple naming scheme to differentiate our products from V² specs. E.g. the ViPC-1 is our product that is compatible to V²PC-1 specifications. You are invited to do the same.
