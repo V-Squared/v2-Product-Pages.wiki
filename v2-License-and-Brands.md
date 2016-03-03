@@ -2,7 +2,7 @@
 
 ## Everything under V² is Open Source ...
 - it will stay that way
-- we currently use the [Gnu Public License aka GPLv3](http://www.gnu.org/licenses/gpl-3.0.en.html) License:
+- we currently use the [GNU General Public License aka GPLv3](http://www.gnu.org/licenses/gpl-3.0.en.html) License:
    - If you want to see another license, open an issue
    - It means you are free to use any materials for Personal, Community or Commercial Projects
    - It also means you need to publish improvements you made in Open Source
