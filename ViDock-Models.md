@@ -3,6 +3,8 @@
 |-----------------------:|:----------------------:|:----------------------:|:--------------------:|
 |   Size  w x d x h [mm] |       245x290x60       |       178x290x190      |      178x290x190     |
 |               Size [L] |          4.0 L         |          10 L          |         10 L         |
+|       Cable Connection | V²C.Nano / V² Adapter  | V²C.Nano / V² Adapter  | V²C.Nano / V² Adapter|
+|          Max Bandwidth |       4000 MB/s        |        4000 MB/s       |       4000 MB/s      |
 |        PCI Express TDP |          300 W         |          500 W         |         500 W        |
 |            Card Height |    Oversized Height    |    Oversized Height    |   Oversized Height   |
 |        Bracket Support |  Single, Double, Dual  |  Single, Double, Dual  | Single, Double, Dual |
