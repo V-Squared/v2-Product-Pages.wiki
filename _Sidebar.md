@@ -1,7 +1,7 @@
 * [[Home]]
 
 ————————————————
-* V²PC — Open Modular PC
+* V² — Open Modular PC
    * [[V² Story & Benefits|v2-PC-Story]]
    * [[V² Standards|v2-PC-Standards]]
    * [[V² Accessories|v2-PC-Accessories]]
