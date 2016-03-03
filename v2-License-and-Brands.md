@@ -30,10 +30,12 @@ Some commercial projects would not allow to use the GPLv3 License. We plan to pr
 ## V² License Grant
 We hereby grant you a non exclusive license to use V², V-Squared, Phoenix-Logo-Squared under the conditions:
 
-1. as outlined above
-2. if you claim that your product is compatible to a certain V²"xyz" product specifications, that you have made 
-   2.1 all efforts to ensure that it really is
-   2.2 once you are made aware of discrepancies you will make efforts to instantly fix the discrepancy or remove the V²"xyz" brand until the discrepancy is fixed.
+
+2. as outlined above
+2. if you claim that your product is compatible to a certain V²"xyz" product specifications, that you have made:
+   1. all efforts to ensure that it really is
+   2. once you are made aware of discrepancies you will make efforts to instantly fix the discrepancy or remove the V²"xyz" brand until the discrepancy is fixed.
+
 
 ## Village Tronic, Phoenix Logo, ViXYZ
 - These brands are owned by Village Tronic and are used to represent Products and Services rendered
