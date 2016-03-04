@@ -2,7 +2,7 @@
 
 ————————————————
 * V² — Open Modular PC
-   * [[Overview]]
+   * [[Overview]] (Village Home)
    * [[V² Story & Benefits|v2-PC-Story]]
    * [[V² Standards|v2-PC-Standards]]
    * [[V² Accessories|v2-PC-Accessories]]
