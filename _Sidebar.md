@@ -30,3 +30,9 @@
    * [[ViDock Models]]
    * [[ViDock Accessories]]
    * [[ViDock Use]]
+
+————————————————
+* Design
+   * [[Design Workflow]]
+   * [[Layout]]
+   * [[V²Slide Show|v2-slide-show]]
