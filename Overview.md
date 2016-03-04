@@ -9,10 +9,12 @@
 - General Purpose Personal Computer
 - Gaming: Console Killer & High End Gaming PC
 - Theater & Audio: Luxury CD / BluRay Player & Artist PC
+
 ## Personal Workstation
 - Silent: i3 + SSD
 - Quadro: i5 + SSD + Quadro GPU
 - Tera: i5 + SSD + Quadro GPU + HDD
+
 ##  Pro Workstation
 - Silent: i5 / i7 + NVME SSD
 - GPU: i5 / i7 + NVME SSD + GPU Add In Card
